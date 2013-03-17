@@ -1,5 +1,4 @@
 
-
 `http://[Sonos player IP]:1400/status`
 
 Lot's of interesting information, including the player's temperature and free memory.
