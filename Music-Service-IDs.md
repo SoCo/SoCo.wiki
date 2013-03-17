@@ -2,6 +2,7 @@ List of Sonos Music services and their ID numbers (Please keep it sorted):
 * 2 = Rhapsody
 * 3 = Pandora
 * 11 = Last.fm
+* 13 = Napster by Rhapsody
 * 1543 = iHeartRadio
 * 2055 = Auepo
 * 2823 = Rdio
