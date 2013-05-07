@@ -1,5 +1,7 @@
 Welcome to the SoCo wiki!
 
-The documents found here are mostly temporary documents used during development:
-* [[Sonos information adresses|Information-Adresses]]
-* [[Music service IDs|Music-Service-IDs]]
+The SoCo documentation is split up into two groups. The programming documentation that explains how to use SoCo, including API's and tutorials, is located at the projects [read the docs page](https://soco.readthedocs.org/en/latest/#). These pages works as the home for documentation relating to the development of the SoCo project itself. These include:
+
+ * [[Contributors get started guide|Get-Started-Contributing]]
+ * [[ToDo list of items to work on|ToDo]]
+ * [[Sonos protocol information collection|SonosProtocol]]
