@@ -7,6 +7,8 @@ The possible statuses are: Not started, In progress, Needs advice, In review, Do
 | Item       | Description                                 | Status    | Contact        |
 |------------|---------------------------------------------|-----------|----------------|
 | Exceptions | Raise custom SoCo exceptions on UPnP errors | In review | @stefankoegl   |
-| Unit tests | Implement unit tests for all methods        | Mixed     | @KennethNielsen|
+| Unit tests | Implement unit tests for all methods        | [Mixed](#unit-tests)Mixed               | @KennethNielsen|
 
+
+https://github.com/SoCo/SoCo/wiki/Todo#unit-tests
 ## Unit tests
