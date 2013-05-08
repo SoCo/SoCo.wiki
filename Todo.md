@@ -9,6 +9,4 @@ The possible statuses are: Not started, In progress, Needs advice, In review, Do
 | Exceptions | Raise custom SoCo exceptions on UPnP errors | In review                | [stefankoegl](https://github.com/stefankoegl) |
 | Unit tests | Implement unit tests for all methods        | [Mixed](ToDo#unit-tests) | [KennethNielsen](https://github.com/KennethNielsen) |
 
-
-https://github.com/SoCo/SoCo/wiki/Todo#unit-tests
 ## Unit tests
