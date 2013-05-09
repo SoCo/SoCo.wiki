@@ -15,11 +15,11 @@ Music library support | Implement music library support  | Not started          
 
 ## Music service plugins
 
-| **Item**   | **Description**                             | **Status**               | **Contact**    |
-| ---------- | ------------------------------------------- | ------------------------ | -------------- |
-| Pandora    | Implement support for the service           | In progress              | [scottgwaters](https://github.com/scottgwaters) |
-| Spotify    | Implement support for the service           | Not started              | N/A            |
-| WiMP       | Implement support for the service           | Not started              | N/A            |
+Item       | Description                                 | Status                   | Contact
+---------- | ------------------------------------------- | ------------------------ | --------------
+Pandora    | Implement support for the service           | In progress              | [scottgwaters](https://github.com/scottgwaters)
+Spotify    | Implement support for the service           | Not started              | N/A
+WiMP       | Implement support for the service           | Not started              | N/A
 
 ## Unit tests
 
