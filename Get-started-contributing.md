@@ -19,7 +19,7 @@ SoCo uses the general github workflow, which is at the core of the following pro
 
  1. **IMPORTANT!** Create a **named feature branch** for you work. This step will create a special branch for your new code. This will make it a lot easier to work with in the rest of the process. [(Details and help)](Get-started-contributing#feature-branches)
  1. **Make the changes** and **commit them in appropriate chunks**. **Push you changes** to your **own SoCo repository** as often as you wish. Remember to document your code on a level roughly matching the rest of the code.[(Help).](https://help.github.com/articles/fork-a-repo)
- 1. Run you code through the **pep8 code checker** before your last commit and push. (Optional, [see below](Get-started-contributing#code-checkers))
+ 1. Run you code through the **[pep8](http://www.python.org/dev/peps/pep-0008/) code checker** before your last commit and push. (Optional, [see below](Get-started-contributing#code-checkers))
 
 ## Submit your code for inclusion in SoCo
  1. **Make a pull request** and wait for feedback. [(Help on pull requests)](https://help.github.com/articles/using-pull-requests)[(Why feedback)](Get-started-contributing#pull-request-feedback)
