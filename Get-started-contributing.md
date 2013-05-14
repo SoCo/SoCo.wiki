@@ -18,14 +18,16 @@ SoCo uses the general github workflow, which is at the core of the following pro
 ## Implementing your changes
 
  1. **IMPORTANT!** Create a **named feature branch** for you work. This step will create a special branch for your new code. This will make it a lot easier to work with in the rest of the process. [(Details and help)](Get-started-contributing#feature-branches)
- 1. **Make the changes** and **commit them in appropriate chunks** and **push you changes** to your **own SoCo repository** as often as you wish. (Everything but the last push is of course optional, but will ensure you against data loss). Remember to document your code on a level roughly matching the rest of the code.
- 1. Run you code through the **pep8 code checker**. (Optional, [see below](Get-started-contributing#code-checkers))
+ 1. **Make the changes** and **commit them in appropriate chunks**. **Push you changes** to your **own SoCo repository** as often as you wish. Remember to document your code on a level roughly matching the rest of the code.[(Help).](https://help.github.com/articles/fork-a-repo)
+ 1. Run you code through the **pep8 code checker** before your last commit and push. (Optional, [see below](Get-started-contributing#code-checkers))
 
 ## Submit your code for inclusion in SoCo
- 1. **Make a pull request** and wait for feedback. [(Help)](https://help.github.com/articles/using-pull-requests)
- 1. **Review the feedback** given on the pull request and, if necessary, implement the required changes by simply pushing them to the named branch you created the pull request for. (They will then automatically become part of the pull request).
+ 1. **Make a pull request** and wait for feedback. [(Help on pull requests)](https://help.github.com/articles/using-pull-requests)[(Why feedback)](Get-started-contributing#pull-request-feedback)
+ 1. **Review the feedback** given on the pull request and, if necessary, implement the required changes.[(Why feedback)](Get-started-contributing#pull-request-feedback)
  1. Watch the code get pulled and **enjoy having contributed to SoCo**.
 
 # Feature Branches
 
 # Code Checkers
+
+# Pull Request Feedback
