@@ -19,7 +19,7 @@ SoCo uses the general github workflow, which is at the core of the following pro
 
  1. **IMPORTANT!** Create a **named feature branch** for you work. This step will create a special branch for your new code. This will make it a lot easier to work with in the rest of the process.
  1. **Push you changes** to your **own SoCo repository** as often as you wish. (Everything but the last push is of course optional, but will ensure you against data loss). Remember to document your code on a level roughly matching the rest of the code.
- 1. Run you code through the *pep8 code checker*. (Optional, [see below](#code-checkers))
+ 1. Run you code through the **pep8 code checker**. (Optional, [see below](#code-checkers))
 
 ## Submit your code for inclusion in SoCo
  1. **Make a pull request** and wait for feedback.
