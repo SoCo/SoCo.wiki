@@ -1,4 +1,4 @@
-**This is still a draft based on the discussion in [ticket 14](https://github.com/SoCo/SoCo/issues/14). This is not yet agreed project policy**
+The project members have agreed on the following commit policy in [ticket 14](https://github.com/SoCo/SoCo/issues/14).
 
 * All bug fixes that does not, or only to a minor degree, change functionality, can be included in the project by any committer (who can also be the author of the change)
 
