@@ -23,6 +23,48 @@ WiMP       | Implement support for the service           | Not started          
 
 ## Unit tests
 
+This section is used for detailed status on the implementation of unit tests for all the methods in SoCo.
+
+### Class: SoCo
+
+Method | Status
+------ | ------
+treble | In progress
+remove_from_queue | In progress
+mute | In progress
+set_play_mode | Not started
+seek | Not started
+previous | Not started
+get_speaker_info | In progress
+pause | In progress
+get_speakers_ip | Not started
+status_light | Not started
+switch_to_line_in | Not started
+unjoin | Not started
+get_current_transport_info | In progress
+next | Not started
+get_favorite_radio_shows | Not started
+__get_radio_favorites | Not started
+play_from_queue | Not started
+get_queue | In progress
+clear_queue | Not started
+__send_command | Not started
+play | In progress
+bass | In progress
+get_current_track_info | In progress
+stop | In progress
+set_player_name | Not started
+volume | In progress
+__parse_error | Not started
+get_favorite_radio_stations | Not started
+join | Not started
+add_to_queue | In progress
+partymode | Not started
+set_loudness | Not started
+play_uri | Not started
+
+### Method
+
 ## Code style
 
 File                | Style check(s) | Status    | Contributor
