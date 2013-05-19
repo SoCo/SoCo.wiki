@@ -63,8 +63,6 @@ partymode | Not started
 set_loudness | Not started
 play_uri | Not started
 
-### Method
-
 ## Code style
 
 File                | Style check(s) | Status    | Contributor
