@@ -1,4 +1,4 @@
-Welcome to the SoCo project. We are really glad that you find it interesting and that you might consider contributing to it. All SoCo development is being done by volunteers in their spare time, so any contributions are most welcome. In order to make it as easy for you to contribute as possible, please read the brief instructions below.
+Welcome to the SoCo project. We are really glad that you find it interesting and that you might consider contributing to it. All SoCo development is being done by volunteers in their spare time, so all contributions are most welcome. In order to make it as easy for you to contribute as possible, please read the brief instructions below.
 
 # What to start hacking on
 
@@ -27,6 +27,9 @@ SoCo uses the general github workflow, which is at the core of the following pro
  1. Watch the code get pulled and **enjoy having contributed to SoCo**.
 
 # Feature Branches
+
+Feature branches are an incredibly useful way of compartmentalizing your work. The idea quite simply is that you create a **one new branch** in your github repository for **each item** (e.g. bugfix, refactoring or new feature) that you want to work on. *To users of older version control systems this will feel unnatural, because in those systems working with branches was so cumbersome and so much "heavy lifting", that you only made them when you had to, e.g. for different versions of the software. But in git making, shifting and merging branches is so easy and cheap (fast) to do, that we do it all the time ;).* The advantage of having a branch for each feature is, that you can easily work on different items at once. E.g. if you find a bug while implementing a large new feature and you would like to have this bug fixed right away, then you can simply start working on a bug fix in a different branch, without having it mixed with your other work.
+But where feature branches are **really incredibly useful** is in the merge request and feedback phase.
 
 # Code Checkers
 
