@@ -29,7 +29,68 @@ SoCo uses the general github workflow, which is at the core of the following pro
 # Feature Branches
 
 Feature branches are an incredibly useful way of compartmentalizing your work. The idea quite simply is that you create a **one new branch** in your github repository for **each item** (e.g. bugfix, refactoring or new feature) that you want to work on. *To users of older version control systems this will feel unnatural, because in those systems working with branches was so cumbersome and so much "heavy lifting", that you only made them when you had to, e.g. for different versions of the software. But in git making, shifting and merging branches is so easy and cheap (fast) to do, that we do it all the time ;).* The advantage of having a branch for each feature is, that you can easily work on different items at once. E.g. if you find a bug while implementing a large new feature and you would like to have this bug fixed right away, then you can simply start working on a bug fix in a different branch, without having it mixed with your other work.
-But where feature branches are **really incredibly useful** is in the merge request and feedback phase.
+
+But where feature branches are **really incredibly useful** is in the pull request and feedback phase. When you make a pull request, what you are actually asking, is to have the main project pull from your **branch** merged, **not** to have **specific commits** pulled, i.e. the pull requests follows the branch not the commits. This means that if you want to add some changes to your pull request, e.g. to include some of the feedback you got, the only thing you need to do is to commit the changes in the branch that you asked to have pulled (i.e. your own branch) and they will automatically become part of the pull request. Note that this mechanism will work on any branch and therefore also on your master branch, so doing this will not require feature branches, but doing it while working on several different topics will. Using only the master branch you will essentially lock your repository to work only on a single item.
+
+## Creating a feature branch
+
+Enough talk, lets see it in action. To create a feature branch do make the following steps. Make sure that you have an remote upstream location defined for this repository:
+
+    git remote -v
+    origin	https://github.com/KennethNielsen/SoCo.git (fetch)
+    origin	https://github.com/KennethNielsen/SoCo.git (push)
+    upstream	https://github.com/SoCo/SoCo.git (fetch)
+    upstream	https://github.com/SoCo/SoCo.git (push)
+
+Notice the upstream reference to this repository. If that is not present add this upstream location [per the instructions on this page](https://help.github.com/articles/syncing-a-fork#the-setup). After this make sure to fetch the latest upstream code:
+
+    git fetch upstream
+
+If you check all the available branches you should now see the upstream branch appear in the list:
+
+    git branch -a
+      master
+    * unittest
+      remotes/origin/HEAD -> origin/master
+      remotes/origin/master
+      remotes/origin/unittest
+      remotes/upstream/master
+
+(you can also tell that I am working on a feature branch called "unittest"). To make a new feature branch first check out the upstream master branch
+
+    git checkout upstream/master 
+    Note: checking out 'upstream/master'.
+    
+    You are in 'detached HEAD' state. You can look around, make experimental
+    changes and commit them, and you can discard any commits you make in this
+    state without impacting any branches by performing another checkout.
+    
+    If you want to create a new branch to retain commits you create, you may
+    do so (now or later) by using -b with the checkout command again. Example:
+    
+      git checkout -b new_branch_name
+    
+    HEAD is now at c69e3ea... Merge pull request #6 from daubman/safe_encode
+
+All right, so it lets me know that I was checking out an upstream branch and in the end it tells me what the last commit made to this branch was. Now to make the feature branch make a new branch from this branch:
+
+    git checkout -b name_of_fancy_new_experimental_feature
+    Switched to a new branch 'name_of_fancy_new_experimental_feature'
+
+And if you execute:
+
+    git branch -a
+      master
+    * name_of_fancy_new_experimental_feature
+      unittest
+      remotes/origin/HEAD -> origin/master
+      remotes/origin/master
+      remotes/origin/unittest
+      remotes/upstream/master
+
+you will see that you have indeed created a new feature and, as git told you, switched to it. Now you can switch between you branch with `git checkout`, work on any branch that you want and the first time you push from your new feature branch it also appear in on the github webpage, from which you can make the pull request.
+
+If you have any questions about this, feel free to [open a new issue about it](https://github.com/SoCo/SoCo/issues) or ask it in the [#soco](http://webchat.freenode.net/) IRC channel on freenode.
 
 # Code Checkers
 
