@@ -8,10 +8,10 @@ The possible statuses are: "Not started", "In progress", "Needs advice", "In rev
 
 Item       | Description                                 | Status                   | Contributor
 ---------- | ------------------------------------------- | ------------------------ | --------------
-Exceptions | Raise custom SoCo exceptions on UPnP errors | [In review](https://github.com/SoCo/SoCo/pull/10) | [stefankoegl](https://github.com/stefankoegl)
+Exceptions | Raise custom SoCo exceptions on UPnP errors | DONE                     | [stefankoegl](https://github.com/stefankoegl)
 Unit tests | Implement unit tests for all methods        | [Mixed](ToDo#unit-tests) | [KennethNielsen](https://github.com/KennethNielsen)
 Code style | Adhere to code style guidelines             | [Mixed](ToDo#code-style) | N/A
-Music library support | Implement music library support  | Not started              | N/A   
+Music library support | Implement music library support  | In review (#20)          | [KennethNielsen](https://github.com/KennethNielsen)
 
 ## Music service plugins
 
