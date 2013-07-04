@@ -4,4 +4,5 @@ The SoCo documentation is split up into two groups. The programming documentatio
 
  * [[Contributors get started guide|Get-Started-Contributing]]
  * [[ToDo list of items to work on|ToDo]]
+ * [[Editing the Sphinx documentation|Documentation]]
  * [[Sonos protocol information collection|Sonos-Protocol-Information]]
