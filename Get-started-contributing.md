@@ -96,4 +96,16 @@ If you have any questions about this, feel free to [open a new issue about it](h
 
 # Code Checkers
 
+There exists several programs to help check Python code against code guidelines and for errors. Coding style guidelines such as [pep8](http://www.python.org/dev/peps/pep-0008/) help to ensure consistency and increase readability. The SoCo project employs 3 different code checkers where possible:
+
+ * [pep8](https://pypi.python.org/pypi/pep8)
+ * [pylint](http://www.pylint.org/)
+ * [pyflakes](https://launchpad.net/pyflakes)
+
+pep8 can be regarded as the bare minimum, it contains conventions that really should be followed. Pylint is a more of a code analysis tool, and besides errors it will also give a lot of advice about things that maybe designed badly etc. These advice are just that, advice, and they not not be followed blindly. There can be good reasons not to follow them (like many of the [R09??]() messages) and maybe one that is flat out wrong ([W0142](http://pylint-messages.wikidot.com/messages:w0142)) deoending on your view. But in general there are a lot of good advice to be had, so think before (disabling meassages)[http://docs.pylint.org/faq.html?highlight=disable#message-control].
+
+All of the code checkers can be run with the pychecker scripts (.sh and .bat depending on platform) from the dev_tools folder. These scripts are also designed to specifically only show the messages, and therefore they can, along with an appropriate filter, be used to highlight errors in Python-editors and Python-IDE's, like e.g. shown here for [geany](http://wiki.geany.org/howtos/check_python_code) and [emacs](Get-started-contributing/Pychecker-in-emacs).
+
+Please check the output of these code checkers before submitting a pull request and if in doubt just ask for help.
+
 # Pull Request Feedback
