@@ -14,7 +14,7 @@ To capture your Sonos packets with Wireshark, you can do the following:
 
 After you have captured the packets, you can analyze their content:
 
-* Filter the view for `http.request`.
+* Filter the view for `http.request` or just `http`.
 * Right-click a packet and select `Follow` > `HTTP Stream`.
 * In this window, you can see the XML exchanged by your computer and the player.
 
