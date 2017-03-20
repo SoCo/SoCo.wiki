@@ -18,4 +18,4 @@ After you have captured the packets, you can analyze their content:
 * Right-click a packet and select `Follow` > `HTTP Stream`.
 * In this window, you can see the XML exchanged by your computer and the player.
 
-You will probably be interested in the `SOAPACTION`, which represents the called method, and the XML within <s:Envelope>.
+You will probably be interested in the `SOAPACTION`, which represents the called method, and the XML within `<s:Envelope>`.
