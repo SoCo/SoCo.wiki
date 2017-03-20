@@ -11,3 +11,11 @@ To capture your Sonos packets with Wireshark, you can do the following:
 * Press enter to start capturing.
 * Go to the Sonos controller and execute the action you want to investigate.
 * Stop capturing by clicking the red square at the top left.
+
+After you have captured the packets, you can analyze their content:
+
+* Filter the view for `http.request`.
+* Right-click a packet and select `Follow` > `HTTP Stream`.
+* In this window, you can see the XML exchanged by your computer and the player.
+
+You will probably be interested in the `SOAPACTION`, which represents the called method, and the XML within <s:Envelope>.
