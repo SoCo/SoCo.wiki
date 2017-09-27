@@ -12,4 +12,6 @@ List of Sonos Music services and their ID numbers (Please keep it sorted):
 * 6663 = Amazon Cloud Player
 * 7431 = Songza
 * 8455 = Murfie
+* 9479 = Sirius XM
 * 9735 = 7digital
+* 36871 = Calm Radio
