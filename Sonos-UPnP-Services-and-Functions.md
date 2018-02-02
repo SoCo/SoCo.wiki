@@ -179,3 +179,29 @@ for service in services:
 ## MusicServices
 * `GetSessionId(ServiceId: int, Username: str) -> {SessionId: str}`
 * `ListAvailableServices() -> {AvailableServiceDescriptorList: str, AvailableServiceTypeList: str, AvailableServiceListVersion: str}`
+
+## Queue
+* `AddURI(QueueID: int, UpdateID: int, EnqueuedURI: str, EnqueuedURIMetaData: str, DesiredFirstTrackNumberEnqueued: int, EnqueueAsNext: bool) -> {FirstTrackNumberEnqueued: int, NumTracksAdded: int, NewQueueLength: int, NewUpdateID: int}`
+* `AddMultipleURIs(QueueID: int, UpdateID: int, ContainerURI: str, ContainerMetaData: str, DesiredFirstTrackNumberEnqueued: int, EnqueueAsNext: bool, NumberOfURIs: int, EnqueuedURIsAndMetaData: str) -> {FirstTrackNumberEnqueued: int, NumTracksAdded: int, NewQueueLength: int, NewUpdateID: int}`
+* `AttachQueue(QueueOwnerID: str) -> {QueueID: int, QueueOwnerContext: str}`
+* `Backup() -> {}`
+* `Browse(QueueID: int, StartingIndex: int, RequestedCount: int) -> {Result: str, NumberReturned: int, TotalMatches: int, UpdateID: int}`
+* `CreateQueue(QueueOwnerID: str, QueueOwnerContext: str, QueuePolicy: str) -> {QueueID: int}`
+* `RemoveAllTracks(QueueID: int, UpdateID: int) -> {NewUpdateID: int}`
+* `RemoveTrackRange(QueueID: int, UpdateID: int, StartingIndex: int, NumberOfTracks: int) -> {NewUpdateID: int}`
+* `ReorderTracks(QueueID: int, StartingIndex: int, NumberOfTracks: int, InsertBefore: int, UpdateID: int) -> {NewUpdateID: int}`
+* `ReplaceAllTracks(QueueID: int, UpdateID: int, ContainerURI: str, ContainerMetaData: str, CurrentTrackIndex: int, NewCurrentTrackIndices: str, NumberOfURIs: int, EnqueuedURIsAndMetaData: str) -> {NewQueueLength: int, NewUpdateID: int}`
+* `SaveAsSonosPlaylist(QueueID: int, Title: str, ObjectID: str) -> {AssignedObjectID: str}`
+
+## GroupManagement
+* `AddMember(MemberID: str, BootSeq: int) -> {CurrentTransportSettings: str, GroupUUIDJoined: str, ResetVolumeAfter: bool, VolumeAVTransportURI: str}`
+* `RemoveMember(MemberID: str) -> {}`
+* `ReportTrackBufferingResult(MemberID: str, ResultCode: int) -> {}`
+
+## GroupRenderingControl
+* `GetGroupMute(InstanceID=0) -> {CurrentMute: bool}`
+* `SetGroupMute(InstanceID=0, DesiredMute: bool) -> {}`
+* `GetGroupVolume(InstanceID=0) -> {CurrentVolume: int}`
+* `SetGroupVolume(InstanceID=0, DesiredVolume: [0..100]) -> {}`
+* `SetRelativeGroupVolume(InstanceID=0, Adjustment: int) -> {NewVolume: int}`
+* `SnapshotGroupVolume(InstanceID=0) -> {}`
