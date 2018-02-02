@@ -1,4 +1,4 @@
-== AVTransport ==
+## AVTransport
 SetAVTransportURI(InstanceID=0, CurrentURI: str, CurrentURIMetaData: str) -> {}
 SetNextAVTransportURI(InstanceID=0, NextURI: str, NextURIMetaData: str) -> {}
 AddURIToQueue(InstanceID=0, EnqueuedURI: str, EnqueuedURIMetaData: str, DesiredFirstTrackNumberEnqueued: int, EnqueueAsNext: bool) -> {FirstTrackNumberEnqueued: int, NumTracksAdded: int, NewQueueLength: int}
@@ -42,7 +42,7 @@ StartAutoplay(InstanceID=0, ProgramURI: str, ProgramMetaData: str, Volume: [0..1
 GetRunningAlarmProperties(InstanceID=0) -> {AlarmID: int, GroupID: str, LoggedStartTime: str}
 SnoozeAlarm(InstanceID=0, Duration: str) -> {}
 
-== ContentDirectory ==
+## ContentDirectory
 GetSearchCapabilities() -> {SearchCaps: str}
 GetSortCapabilities() -> {SortCaps: str}
 GetSystemUpdateID() -> {Id: int}
@@ -60,7 +60,7 @@ GetShareIndexInProgress() -> {IsIndexing: bool}
 GetBrowseable() -> {IsBrowseable: bool}
 SetBrowseable(Browseable: bool) -> {}
 
-== DeviceProperties ==
+## DeviceProperties
 SetLEDState(DesiredLEDState: [On, Off]) -> {}
 GetLEDState() -> {CurrentLEDState: [On, Off]}
 AddBondedZones(ChannelMapSet: str) -> {}
@@ -88,7 +88,7 @@ GetButtonState() -> {State: str}
 SetButtonLockState(DesiredButtonLockState: [On, Off]) -> {}
 GetButtonLockState() -> {CurrentButtonLockState: [On, Off]}
 
-== RenderingControl ==
+## RenderingControl
 GetMute(InstanceID=0, Channel: [Master, LF, RF, SpeakerOnly]) -> {CurrentMute: bool}
 SetMute(InstanceID=0, Channel: [Master, LF, RF, SpeakerOnly], DesiredMute: bool) -> {}
 ResetBasicEQ(InstanceID=0) -> {Bass: int, Treble: int, Loudness: bool, LeftVolume: int, RightVolume: int}
@@ -118,7 +118,7 @@ SetRoomCalibrationX(InstanceID=0, CalibrationID: str, Coefficients: str, Calibra
 GetRoomCalibrationStatus(InstanceID=0) -> {RoomCalibrationEnabled: bool, RoomCalibrationAvailable: bool}
 SetRoomCalibrationStatus(InstanceID=0, RoomCalibrationEnabled: bool) -> {}
 
-== ZoneGroupTopology ==
+## ZoneGroupTopology
 CheckForUpdate(UpdateType: [All, Software], CachedOnly: bool, Version: str) -> {UpdateItem: str}
 BeginSoftwareUpdate(UpdateURL: str, Flags: int, ExtraOptions: str) -> {}
 ReportUnresponsiveDevice(DeviceUUID: str, DesiredAction: [Remove, TopologyMonitorProbe, VerifyThenRemoveSystemwide]) -> {}
@@ -127,7 +127,7 @@ RegisterMobileDevice(MobileDeviceName: str, MobileDeviceUDN: str, MobileIPAndPor
 GetZoneGroupAttributes() -> {CurrentZoneGroupName: str, CurrentZoneGroupID: str, CurrentZonePlayerUUIDsInGroup: str}
 GetZoneGroupState() -> {ZoneGroupState: str}
 
-== AlarmClock ==
+## AlarmClock
 SetFormat(DesiredTimeFormat: str, DesiredDateFormat: str) -> {}
 GetFormat() -> {CurrentTimeFormat: str, CurrentDateFormat: str}
 SetTimeZone(Index: int, AutoAdjustDst: bool) -> {}
@@ -146,7 +146,7 @@ ListAlarms() -> {CurrentAlarmList: str, CurrentAlarmListVersion: str}
 SetDailyIndexRefreshTime(DesiredDailyIndexRefreshTime: str) -> {}
 GetDailyIndexRefreshTime() -> {CurrentDailyIndexRefreshTime: str}
 
-== SystemProperties ==
+## SystemProperties
 SetString(VariableName: str, strValue: str) -> {}
 GetString(VariableName: str) -> {StringValue: str}
 Remove(VariableName: str) -> {}
@@ -164,6 +164,6 @@ EnableRDM(RDMValue: bool) -> {}
 GetRDM() -> {RDMValue: bool}
 ReplaceAccountX(AccountUDN: str, NewAccountID: str, NewAccountPassword: str, AccountToken: str, AccountKey: str, OAuthDeviceID: str) -> {NewAccountUDN: str}
 
-== MusicServices ==
+## MusicServices
 GetSessionId(ServiceId: int, Username: str) -> {SessionId: str}
 ListAvailableServices() -> {AvailableServiceDescriptorList: str, AvailableServiceTypeList: str, AvailableServiceListVersion: str}
