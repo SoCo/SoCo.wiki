@@ -1,3 +1,13 @@
+```python
+services = [player.avTransport, player.contentDirectory, player.deviceProperties, player.renderingControl, player.zoneGroupTopology, player.alarmClock, player.systemProperties, player.musicServices]
+for service in services:
+    print('== {} =='.format(service.service_type))
+    for action in service.iter_actions():
+        if any(arg.vartype.range for arg in action.in_args):
+            print(action)
+    print()
+```
+
 ## AVTransport
 * `SetAVTransportURI(InstanceID=0, CurrentURI: str, CurrentURIMetaData: str) -> {}`
 * `SetNextAVTransportURI(InstanceID=0, NextURI: str, NextURIMetaData: str) -> {}`
