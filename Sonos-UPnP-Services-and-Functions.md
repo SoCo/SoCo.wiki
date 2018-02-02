@@ -1,10 +1,12 @@
+This is a list of all Sonos UPnP service functions and their signatures. You can use it to find the right function call if the SoCo library does not directly support the action.
+
+This list was compiled using the following code:
 ```python
 services = [player.avTransport, player.contentDirectory, player.deviceProperties, player.renderingControl, player.zoneGroupTopology, player.alarmClock, player.systemProperties, player.musicServices]
 for service in services:
     print('== {} =='.format(service.service_type))
     for action in service.iter_actions():
-        if any(arg.vartype.range for arg in action.in_args):
-            print(action)
+        print(action)
     print()
 ```
 
