@@ -2,9 +2,12 @@ Welcome to the SoCo project. We are really glad that you find it interesting and
 
 # What to start hacking on
 
-No matter if you have already got a subject in mind, or would like to work on one of the items that has already been requested, please consult the [code documentation](https://soco.readthedocs.org/en/latest/) to see what is already implemented and the [ToDo list](ToDo) to see what is being worked on right now. If you want to help with one of the items already in progress please contact the appropriate contributor.
+If you don't already know what you want to do, you can search the issues for the ["Help wanted"](https://github.com/SoCo/SoCo/labels/Help%20wanted) label. There, we are looking for new contributors to help us out with relatively small tasks. The issues marked with "Byte size" require small code changes, so they might be the right subject for a first contribution.
 
-If you are planning a large feature addition, please _feel free_ to [open an issue](https://github.com/SoCo/SoCo/issues) and ask for feedback on the structure you propose for this new addition. If you are planning to make significant structural changes to the existing code *please do* [open an issue](https://github.com/SoCo/SoCo/issues) and ask for feedback before you start the implementation.
+No matter if you have already got a subject in mind, or would like to work on one of the items that has already been requested, please consult the [code documentation](https://soco.readthedocs.org/en/latest/) to see what is already implemented and the issues list to see what is being worked on right now. If you want to help with one of the items already in progress please contact the appropriate contributor.
+
+If you are planning a large feature addition, please _feel free_ to [open an issue](https://github.com/SoCo/SoCo/issues) and ask for feedback on the structure you propose for this new addition.
+If you are planning to make significant structural changes to the existing code **please do** [open an issue](https://github.com/SoCo/SoCo/issues) and ask for feedback before you start the implementation.
 
 # Code workflow
 
