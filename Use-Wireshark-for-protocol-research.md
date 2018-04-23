@@ -10,7 +10,8 @@ To capture your Sonos packets with Wireshark, you can do the following:
 
 After you have captured the packets, you can analyze their content:
 
-* Filter the view for http traffic by entering `http` into the filter box.
+* Filter the view via the filter box below the toolbar.
+  * Filter for http traffic by entering `http`
   * To exclude responses, filter by `http.request`.
   * To filter for communication with a specific IP, filter by `ip.addr==xxx.xxx.xxx.xxx`.\
     To find the IP address of your speaker: In the Sonos Controller go to `Help` > `About my Sonos system`
