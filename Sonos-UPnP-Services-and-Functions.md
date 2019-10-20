@@ -1,4 +1,4 @@
-This is a list of all Sonos UPnP service functions and their signatures. You can use it to find the right function call if the SoCo library does not directly support the action.
+This is a static list of all Sonos UPnP service functions and their signatures, updated as of 2019-10-20. You can use it to find the right function call if the SoCo library does not directly support the action.
 
 This list was compiled using the following code:
 ```python
